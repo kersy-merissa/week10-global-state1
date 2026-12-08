@@ -91,7 +91,7 @@ export default function App() {
         <BudgetSection />
         <DestinationsSection />
         <ItinerarySection />
-        <CheckoutSection />
+        <CheckoutSection key={user?.email ?? "guest"} />
       </main>
     </div>
   );
